@@ -1,0 +1,265 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 31
+  },
+  "Cols": {
+    "RowColumnAttachedInfos": {
+      "0": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      },
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "4": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 10.0
+        }
+      },
+      "19": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0,
+          "Mode": 2,
+          "MinLength": {
+            "Unit": 1
+          },
+          "MaxLength": {
+            "Value": 1.0
+          }
+        }
+      }
+    },
+    "Count": 20
+  },
+  "Values": {
+    "5,3": "비밀번호 재설정",
+    "9,3": "*",
+    "9,4": "새 비밀번호",
+    "13,3": "*",
+    "13,4": "새 비밀번호 확인",
+    "18,3": "재설정",
+    "21,3": "취소",
+    "25,3": "쉽게 예상할 수 있는 비밀번호는 피해야 합니다"
+  },
+  "AttachInfos": {
+    "10,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "ShowPassword": true,
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ResetPassword_NewPassword"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "14,3": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "ShowPassword": true,
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_NewUnderlineUpdate",
+        "ForguncyAttribute": "ResetPassword_ConfirmPassword"
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
+      }
+    },
+    "18,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "재설정",
+        "AutoExecute": true,
+        "TemplateKey": "_RS_Main1",
+        "ForguncyAttribute": "ResetPassword_Button"
+      }
+    },
+    "21,3": {
+      "CellType": {
+        "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+            "NavigateType": "back",
+            "BreakpointIdentity": "e499047d-5af7-40a0-abca-226febc0670f"
+          }
+        ],
+        "Text": "취소",
+        "ClickMode": 1,
+        "TemplateKey": "_RS_Main"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "FontFamily": 0,
+        "FontSize": 24.0,
+        "FontWeight": 1,
+        "Foreground": 2,
+        "Formatter": 3,
+        "HorizontalAlignment": 4,
+        "VerticalAlignment": 5
+      },
+      {
+        "FontFamily": 0,
+        "Foreground": 6,
+        "HorizontalAlignment": 4,
+        "Underline": false,
+        "Strikethrough": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666984558105,
+        "Foreground": 7,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 14.666666666666666,
+        "Foreground": 8,
+        "Formatter": 9
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 16.0,
+        "Foreground": null,
+        "Formatter": 3,
+        "HorizontalAlignment": 10,
+        "Underline": false
+      },
+      {
+        "FontFamily": 0,
+        "FontSize": 13.333333333333332,
+        "Foreground": 11,
+        "Formatter": 3,
+        "HorizontalAlignment": 10
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Body",
+        "Bold",
+        "Text 1 25",
+        "[AUTO]General",
+        "Left",
+        "Bottom",
+        "#FFFF0000",
+        "#FF7F7F7F",
+        "Text 1 15",
+        "@",
+        "Center",
+        "Background 1 -35",
+        "#FF000000"
+      ]
+    },
+    "CellStyles": {
+      "5,3": 0,
+      "9,3": 1,
+      "9,4": 2,
+      "10,3": 3,
+      "13,3": 1,
+      "13,4": 2,
+      "14,3": 3,
+      "18,3": 4,
+      "21,3": 5,
+      "25,3": 6
+    },
+    "SheetStyle": {
+      "FontFamily": 0,
+      "FontSize": -999.0,
+      "Foreground": 12
+    }
+  },
+  "Spans": [
+    "5,3,2,14",
+    "10,3,2,14",
+    "14,3,2,14",
+    "18,3,2,14",
+    "21,3,1,14",
+    "25,3,1,14"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "Title": "비밀번호 재설정",
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "PropertyDefinitions": [],
+    "CommandDefinitions": [],
+    "MethodDefinitions": [],
+    "PageLoadedCommandList": [],
+    "IsBuiltInPage": true,
+    "IsMobilePage": true
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "Name": "403a73b9-04b9-4974-828b-bd0f78a1f8a0.png",
+      "StyleInfo": {
+        "CornerRadius": 20.0,
+        "Fill": "#FFF6F6F8",
+        "StrokeDashType": 8,
+        "Stroke": "black",
+        "StrokeThickness": 0.0
+      },
+      "IsAutomaticStroke": false,
+      "IsAutomaticFill": false,
+      "Location": "20,60",
+      "Size": "340,420"
+    }
+  ]
+}//90bJMi0dJovaHrrD3njDPANVN/BrEEMs4Mq75m8iOhfV+WYeiMjMT85XZYAjL+SOLgYI/S3AeIZmgispEhsY8hAjCdHf1kDg5sSF+rEvwUn8e3MYR0pciBDhzztBDMdptV3D60iDAct6YRMeozFAcAtM+jaF9wmnxp7RrURXmW6RuaiW7jFK+7uU+y7jOVLAKsaKNPBhCBhMkSgllHL0SODJWEvQTwa14Duvzc/Z1+KBJagEsqTsEzMX6N6xdxRcDGyRO66+sO8BZ4WMKlAn7zZiyp+VZqn+mb6q6vmEn1xxc5FhmY0LeY49NpDMJHEPeiztITwNYykfapnpL8pUbqnUk1u9g5w4GDnUDSxpUcT7KPlsy5mSWr5okOfp2bb4RcMajlwui8/wAo4VGZDx/Dw/aejiL/Mjlh16WwgtLMurrLdIYMlyGZ+3P7p//GHOUSwyq9INfyUxpVK+uiKpDdHWeVanFhgiPhXfTTWGy7/xwB3dKqpfum7CclwfR3JyQKJXGrxD0Ny0g2TA5ABndsfBzX4ETpyrY26AoZuVDrJ2wgbBnxIP8v0qj4GCkEmSnKpp2YsVNWlhEF2AXp49+wSgFJjMz1M3JfRO9Vc98gVJ15UoMLb4N5wCutU8w20Xyj/5oAoRbKJX8IJ9Hb+lqDe52cOygcHrFCDqwsAEEh6p3vjzSe/8EpeDJZEQvQfTMwXS6J2sZj7jfM082P2jc2fnWqL4BiBYEX82rYTXtES1fKDNst2wroo4nIeYTVQjnB6yrbgy1e2Agg/Ti5DkeqbJ5ksg32dR2Xjd0DnrjfSSJ77L8tkbrDrP+r57ufzNIiJbwDKrH78YmW/DfLhcC2hLazzfK/yu8RfC5GrsROU14FUuad/RcAJyvcoQotiGT9xCdcofgMyjoQptHtk2jFfcMEiB32wI6W2iSTvagDkkaEYO1k9lLMtEWK48PrZCbwEk8pKw2Rj5wjI3kRo7pUvudAJlPHIEQGTXrseQoRpV0Nk6aMGlWIezwmr0jtkOv/ZHTPucFzEwgn/gXiiP33VHo1UGzIW8GOa/cDfLmfmIxy2qBpR9c0aQQ6ZqY3M3wots+dHCMsi6Snf1/yPXfYC8N+admvWOS/6fKQE2U1lxtfzdGuRZOmyS5zEkh6RkyTBwmH2inSApi5EhuskB1bp4XmG5CSZvBIqo2CE5lKsCI06j7wbRfz4HJZMDHvPkc6DzSSnFfxSBRwskPpc8oagLwF/v0ptUGZSdsAoVAYgwEUGON3ir5NbjEV5LG2p8EYG91+e13r3BB7t5KoUN3ZJ4eR8cfh+EA0XBdy/Fb34wZt0LcGbxXBMvgYWH6GhWqmpVy1g7BPTTMS1S83DbKHeo93CK7MRIdjavKdW2+4yaxoywtJcZ1QbhdSuvAUEQtngrFxQ20Gfq63lY3yxwCSckv5cGqAvhb21wXEMkxrZHHo5f3mNl1OjAwJHbuBR8saKumx193Pp7gysIY8wKkWLP5SaaZyECA5VM3yTvODd2GUvZximpKjue8aZdecP/8QokGIzwIHcMOs+h3P/PHvkKgLCA18HrCZTcTM27lHUfrgMTnjA18ja65KSb0W/uEgj/8eZmv6dF+Z9nvZaFde+RT3E53VV8g6ATT93UZig99sXndW4Ym5SP/PETM8ga1zsNU8TI6rLdi1Q2mtXvg7CRpm+UahQTsO6fkRW+i/TbzIZC7FgFG26Ch2JSb1X45rodsKT/DPE467TxUiWdx+AaqCWX7loeXyeVidAZGttdDJY+d3Zq3KNKWkI2nVl5cyfENx64mRXjw98LMOh0b2dLlwENJzYqPjylwr6vVFmmNUKcrcPRyS1kkBlQmUHuiuX2Q7bKPvr/OSHgTgG+fjMFZDY65/eM8CGr5MgVP53hgLgYOFK8Xg6eK/KsJ5rHsHbl9af2vYKPs+yq4TQ+Yg==|1944
